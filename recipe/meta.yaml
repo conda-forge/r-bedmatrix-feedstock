@@ -3,7 +3,7 @@
 
 package:
   name: r-bedmatrix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 53944ba9290d57525fd75751f575a882edc432183495bed15e5476499e82b337
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
